@@ -1,0 +1,16 @@
+--model qwen2.5-7b --users 0-59 --seeds 1 --pt-lr 1.0 --variant ctx --shard 0 --nshards 4 --db runs/S7/ctx.db
+--model qwen2.5-7b --users 0-59 --seeds 1 --pt-lr 1.0 --variant ctx --shard 1 --nshards 4 --db runs/S7/ctx.db
+--model qwen2.5-7b --users 0-59 --seeds 1 --pt-lr 1.0 --variant ctx --shard 2 --nshards 4 --db runs/S7/ctx.db
+--model qwen2.5-7b --users 0-59 --seeds 1 --pt-lr 1.0 --variant ctx --shard 3 --nshards 4 --db runs/S7/ctx.db
+--model llama3.2-3b --users 0-59 --seeds 1 --pt-lr 1.0 --variant ctx --shard 0 --nshards 4 --db runs/S7/ctx.db
+--model llama3.2-3b --users 0-59 --seeds 1 --pt-lr 1.0 --variant ctx --shard 1 --nshards 4 --db runs/S7/ctx.db
+--model llama3.2-3b --users 0-59 --seeds 1 --pt-lr 1.0 --variant ctx --shard 2 --nshards 4 --db runs/S7/ctx.db
+--model llama3.2-3b --users 0-59 --seeds 1 --pt-lr 1.0 --variant ctx --shard 3 --nshards 4 --db runs/S7/ctx.db
+--model qwen2.5-1.5b --users 0-59 --seeds 1 --pt-lr 1.0 --variant ctx --shard 0 --nshards 4 --db runs/S7/ctx.db
+--model qwen2.5-1.5b --users 0-59 --seeds 1 --pt-lr 1.0 --variant ctx --shard 1 --nshards 4 --db runs/S7/ctx.db
+--model qwen2.5-1.5b --users 0-59 --seeds 1 --pt-lr 1.0 --variant ctx --shard 2 --nshards 4 --db runs/S7/ctx.db
+--model qwen2.5-1.5b --users 0-59 --seeds 1 --pt-lr 1.0 --variant ctx --shard 3 --nshards 4 --db runs/S7/ctx.db
+--model llama3.2-1b --users 0-59 --seeds 1 --pt-lr 0.1 --variant ctx --shard 0 --nshards 4 --db runs/S7/ctx.db
+--model llama3.2-1b --users 0-59 --seeds 1 --pt-lr 0.1 --variant ctx --shard 1 --nshards 4 --db runs/S7/ctx.db
+--model llama3.2-1b --users 0-59 --seeds 1 --pt-lr 0.1 --variant ctx --shard 2 --nshards 4 --db runs/S7/ctx.db
+--model llama3.2-1b --users 0-59 --seeds 1 --pt-lr 0.1 --variant ctx --shard 3 --nshards 4 --db runs/S7/ctx.db

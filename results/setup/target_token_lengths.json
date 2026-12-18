@@ -1,0 +1,23 @@
+{
+ "smollm2-360m": {
+  "n": 6240,
+  "max_tokens_incl_eos": 142,
+  "frac_over_64": 0.2417,
+  "p50": 43,
+  "p90": 115
+ },
+ "qwen2.5-7b": {
+  "n": 6240,
+  "max_tokens_incl_eos": 105,
+  "frac_over_64": 0.1316,
+  "p50": 43,
+  "p90": 87
+ },
+ "llama3.2-1b": {
+  "n": 6240,
+  "max_tokens_incl_eos": 105,
+  "frac_over_64": 0.1316,
+  "p50": 43,
+  "p90": 87
+ }
+}

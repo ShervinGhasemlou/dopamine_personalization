@@ -1,0 +1,16 @@
+{
+ "n_users": 100,
+ "dim": 30720,
+ "spearman_shared_vs_cos_raw": [
+  0.6090378756789819,
+  0.0
+ ],
+ "spearman_shared_vs_cos_residual": [
+  0.6257736627554387,
+  0.0
+ ],
+ "mean_offdiag_cos_raw": 0.3597023541210879,
+ "mean_offdiag_cos_residual": -0.009705225161566147,
+ "energy_frac_mean_overall": 0.36649319583315143,
+ "energy_frac_mean_per_user_median": 0.35538126086899385
+}

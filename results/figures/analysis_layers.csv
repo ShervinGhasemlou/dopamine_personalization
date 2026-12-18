@@ -1,0 +1,14 @@
+row,mode,mean,ci_lo,ci_hi,n
+layer_0,trained,0.3147,0.3147,0.3147,28
+layer_16,trained,0.3134,0.3134,0.3134,28
+layer_24,trained,0.3138,0.3138,0.3138,28
+layer_31,trained,0.3067,0.3067,0.3067,26
+layer_8,trained,0.3112,0.3112,0.3112,28
+all,trained,0.9254,0.9254,0.9254,28
+every2,trained,0.8187,0.8187,0.8187,28
+every4,trained,0.3692,0.3692,0.3692,28
+first_third,trained,0.5844,0.5844,0.5844,28
+last_third,trained,0.3205,0.3205,0.3205,28
+middle_third,trained,0.5942,0.5942,0.5942,28
+every2,zeroed,0.3505,0.3505,0.3505,27
+every4,zeroed,0.3167,0.3167,0.3167,27

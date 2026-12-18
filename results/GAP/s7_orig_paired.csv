@@ -1,0 +1,13 @@
+model,a,b,metric,n_units,n_users,mean_a,mean_b,diff_a_minus_b,ci95_lo,ci95_hi,p_boot
+llama3.2-3b,steer_ttl,base,overall_acc_v2,200,100,0.9536,0.3200,+0.6336,+0.5994,+0.6671,0.0000
+llama3.2-3b,steer_ttl,base,overall_acc,200,100,0.8866,0.3200,+0.5666,+0.5339,+0.5991,0.0000
+llama3.2-3b,steer_ttl,base,eval_ce,200,100,0.0598,3.2194,-3.1596,-3.2667,-3.0527,0.0000
+llama3.2-3b,steer_ttl,lora_ttl,overall_acc_v2,200,100,0.9536,0.9549,-0.0013,-0.0024,-0.0003,0.0072
+llama3.2-3b,steer_ttl,lora_ttl,overall_acc,200,100,0.8866,0.8878,-0.0012,-0.0024,-0.0002,0.0252
+llama3.2-3b,steer_ttl,lora_ttl,eval_ce,200,100,0.0598,0.0054,+0.0544,+0.0457,+0.0636,0.0000
+qwen2.5-7b,steer_ttl,base,overall_acc_v2,200,100,0.9551,0.3218,+0.6333,+0.6001,+0.6659,0.0000
+qwen2.5-7b,steer_ttl,base,overall_acc,200,100,0.8881,0.3218,+0.5663,+0.5343,+0.5981,0.0000
+qwen2.5-7b,steer_ttl,base,eval_ce,200,100,0.0044,3.0752,-3.0708,-3.1719,-2.9701,0.0000
+qwen2.5-7b,steer_ttl,lora_ttl,overall_acc_v2,200,100,0.9551,0.9550,+0.0001,-0.0004,+0.0006,0.6380
+qwen2.5-7b,steer_ttl,lora_ttl,overall_acc,200,100,0.8881,0.8880,+0.0001,-0.0006,+0.0006,0.7712
+qwen2.5-7b,steer_ttl,lora_ttl,eval_ce,200,100,0.0044,0.0046,-0.0002,-0.0013,+0.0008,0.6714

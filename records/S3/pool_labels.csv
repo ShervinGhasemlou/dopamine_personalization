@@ -1,0 +1,16 @@
+model_dir,label,count,global_majority
+qwen,5,11207,5
+qwen,3,1165,5
+qwen,4,2768,5
+qwen,2,481,5
+qwen,1,379,5
+smol,5,11207,5
+smol,3,1165,5
+smol,4,2768,5
+smol,2,481,5
+smol,1,379,5
+val,5,11207,5
+val,3,1165,5
+val,4,2768,5
+val,2,481,5
+val,1,379,5

@@ -1,0 +1,65 @@
+{
+ "seed0_test0-99": {
+  "n": 100,
+  "oracle_v1": 0.946,
+  "oracle_v1_format": 0.77,
+  "oracle_v2": 1.0,
+  "oracle_v2f": 0.992
+ },
+ "seed0_val100-129": {
+  "n": 30,
+  "oracle_v1": 0.9467,
+  "oracle_v1_format": 0.8,
+  "oracle_v2": 1.0,
+  "oracle_v2f": 0.9867
+ },
+ "seed0_repro0-19": {
+  "n": 20,
+  "oracle_v1": 0.95,
+  "oracle_v1_format": 0.75,
+  "oracle_v2": 1.0,
+  "oracle_v2f": 1.0
+ },
+ "seed1_test0-99": {
+  "n": 100,
+  "oracle_v1": 0.92,
+  "oracle_v1_format": 0.66,
+  "oracle_v2": 1.0,
+  "oracle_v2f": 0.988
+ },
+ "seed1_val100-129": {
+  "n": 30,
+  "oracle_v1": 0.9267,
+  "oracle_v1_format": 0.6333,
+  "oracle_v2": 1.0,
+  "oracle_v2f": 1.0
+ },
+ "seed1_repro0-19": {
+  "n": 20,
+  "oracle_v1": 0.89,
+  "oracle_v1_format": 0.5,
+  "oracle_v2": 1.0,
+  "oracle_v2f": 0.99
+ },
+ "seed2_test0-99": {
+  "n": 100,
+  "oracle_v1": 0.944,
+  "oracle_v1_format": 0.74,
+  "oracle_v2": 1.0,
+  "oracle_v2f": 0.996
+ },
+ "seed2_val100-129": {
+  "n": 30,
+  "oracle_v1": 0.9133,
+  "oracle_v1_format": 0.6333,
+  "oracle_v2": 1.0,
+  "oracle_v2f": 0.9867
+ },
+ "seed2_repro0-19": {
+  "n": 20,
+  "oracle_v1": 0.94,
+  "oracle_v1_format": 0.75,
+  "oracle_v2": 1.0,
+  "oracle_v2f": 0.99
+ }
+}

@@ -1,0 +1,5 @@
+model,dtype,cond,K,n_users,n_user_prompt_pairs,max_abs_logit_diff,median_max_abs_logit_diff,max_logit_abs,frac_pairs_all64_tokens_identical,mean_token_agree,min_first_divergence,mean_prefill_argmax_agree,source
+qwen2.5-7b,bfloat16,dopamine,8,8,32,1.09375,0.4609375,35.25,0.96875,0.98046875,24,0.98828125,qwen2.5-7b.jsonl
+qwen2.5-7b,bfloat16,frozen,8,8,32,0.78125,0.296875,26.5,0.65625,0.841796875,3,0.989843750372529,qwen2.5-7b.jsonl
+smollm2-360m,float32,dopamine,8,8,32,0.0006575584411621094,0.00020170211791992188,29.56875228881836,1.0,1.0,64,1.0,smollm2-360m.jsonl
+smollm2-360m,float32,frozen,8,8,32,0.00022125244140625,0.00017070770263671875,26.950000762939453,1.0,1.0,64,1.0,smollm2-360m.jsonl

@@ -1,0 +1,6 @@
+# Tested on Python 3.12. CPU and CUDA builds of this PyTorch version are available.
+# Select the appropriate PyTorch wheel for your hardware before installing this file.
+torch==2.8.0
+transformers==4.56.2
+safetensors==0.6.2
+pytest==8.4.2

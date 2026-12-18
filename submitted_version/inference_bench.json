@@ -1,0 +1,53 @@
+{
+  "model": "smollm2-360m",
+  "n_tokens": 48,
+  "methods": {
+    "base": {
+      "tok_per_s_mean": 48.477845872306226,
+      "tok_per_s_min": 45.30032239308916,
+      "tok_per_s_max": 49.96093784121816,
+      "peak_mem_bytes": 1490781184
+    },
+    "taugate_ttl": {
+      "tok_per_s_mean": 46.89618717492467,
+      "tok_per_s_min": 45.113180809823646,
+      "tok_per_s_max": 48.43613613929095,
+      "peak_mem_bytes": 1490945024
+    },
+    "modecode_ttl": {
+      "tok_per_s_mean": 45.70203631008098,
+      "tok_per_s_min": 35.50806189332974,
+      "tok_per_s_max": 47.24251875195791,
+      "peak_mem_bytes": 1502086656
+    },
+    "ia3_ttl": {
+      "tok_per_s_mean": 41.07913394454492,
+      "tok_per_s_min": 37.067893777779986,
+      "tok_per_s_max": 42.5577962327902,
+      "peak_mem_bytes": 1502512640
+    },
+    "lora_unmerged": {
+      "tok_per_s_mean": 27.979971187534954,
+      "tok_per_s_min": 26.687586900498406,
+      "tok_per_s_max": 28.902265534961522,
+      "peak_mem_bytes": 1519453696
+    },
+    "lora_merged": {
+      "tok_per_s_mean": 46.99442629587959,
+      "tok_per_s_min": 43.64877028841457,
+      "tok_per_s_max": 50.615410645933764,
+      "peak_mem_bytes": 1502217728
+    }
+  },
+  "multitenant": {
+    "K": 16,
+    "taugate_batched_users_per_forward": 16,
+    "taugate_aggregate_tok_per_s": 640.7963285596917,
+    "taugate_wall_seconds": 1.1985087394714355,
+    "taugate_batched_peak_mem_bytes": 1592644608,
+    "merged_lora_aggregate_tok_per_s": 47.31334908004083,
+    "merged_lora_wall_seconds": 16.232205390930176,
+    "merged_lora_users_per_forward": 1,
+    "speedup_batched_vs_sequential": 13.543668774654808
+  }
+}

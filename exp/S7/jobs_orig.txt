@@ -1,0 +1,8 @@
+--model qwen2.5-7b --users 0-99 --seeds 0,1 --shard 0 --nshards 4 --db runs/S7/orig.db
+--model qwen2.5-7b --users 0-99 --seeds 0,1 --shard 1 --nshards 4 --db runs/S7/orig.db
+--model qwen2.5-7b --users 0-99 --seeds 0,1 --shard 2 --nshards 4 --db runs/S7/orig.db
+--model qwen2.5-7b --users 0-99 --seeds 0,1 --shard 3 --nshards 4 --db runs/S7/orig.db
+--model llama3.2-3b --users 0-99 --seeds 0,1 --shard 0 --nshards 4 --db runs/S7/orig.db
+--model llama3.2-3b --users 0-99 --seeds 0,1 --shard 1 --nshards 4 --db runs/S7/orig.db
+--model llama3.2-3b --users 0-99 --seeds 0,1 --shard 2 --nshards 4 --db runs/S7/orig.db
+--model llama3.2-3b --users 0-99 --seeds 0,1 --shard 3 --nshards 4 --db runs/S7/orig.db

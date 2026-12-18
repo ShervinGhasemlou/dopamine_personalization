@@ -1,0 +1,13 @@
+# Models for the rebuttal (Setup step 2). Format: <name used by steer/common/config.py>  [<ungated byte-identical source>]
+# Exact repos come from steer/common/config.py (note: qwen2.5-7b and llama3.2-1b/3b point at BASE models there).
+# meta-llama/* is gated and the Hugging Face mirror we used returns 404 for its files; the listed sources have the same git blob ids
+# for model.safetensors*, config.json, tokenizer*.json and special_tokens_map.json as the gated repo (fetch_hf checks this
+# and refuses otherwise); only their generation_config.json is an early upload with a JSON syntax error.
+HuggingFaceTB/SmolLM2-360M
+Qwen/Qwen2.5-1.5B-Instruct
+meta-llama/Llama-3.2-1B  NousResearch/Llama-3.2-1B
+Qwen/Qwen2.5-3B-Instruct
+meta-llama/Llama-3.2-3B  alpindale/Llama-3.2-3B
+Qwen/Qwen2.5-7B
+Qwen/Qwen2.5-7B-Instruct
+Qwen/Qwen2.5-14B-Instruct

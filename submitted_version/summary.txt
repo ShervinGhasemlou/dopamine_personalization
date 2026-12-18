@@ -1,0 +1,25 @@
+method                       n         eval_ce     overall_acc   win_vs_promptgeneric_ce_deltatrainable_params   adapt_seconds
+------------------------------------------------------------------------------------------------------------------------------
+base                       700          3.2680          0.3136             nan          0.0000               0          0.0000
+prompt_only                700          3.1431          0.3218          0.5000         -0.0300               0          0.0000
+lora_ttl                   700          0.0457          0.8985          0.9765          0.5829       4,349,952          6.8695
+ia3_ttl                    700          1.8937          0.3145          0.4833         -0.4763         105,325          4.1958
+taugate_ttl               1051          2.5816          0.3191          0.4820         -0.2144          52,476          2.6939
+modecode_ttl              1349          3.0683          0.3221          0.4798         -0.0164              58          2.8632
+
+EFFICIENCY LEADERBOARD [smollm2-360m_lexical_n20]
+method                  Δnll          Δacc    Δnll/param     Δnll/optB    Δnll/aFLOP  Δnll/B(fp16)       Δnll/KL
+----------------------------------------------------------------------------------------------------------------
+prompt_only           0.0107     6.250e-03           nan           nan     8.233e-17           nan           nan
+lora_ttl              4.7510        0.8180     1.094e-06     1.368e-07     3.642e-14     5.471e-07        0.3246
+ia3_ttl               1.5141     1.500e-03     1.479e-05     1.847e-06     1.161e-14     7.393e-06        3.9939
+taugate_ttl           0.5165     2.500e-04     1.261e-05     1.576e-06     7.918e-15     6.305e-06       20.5451
+modecode_ttl          0.0745    -2.500e-04     1.164e-03     1.443e-04     1.142e-15     5.818e-04       20.1805
+----------------------------------------------------------------------------------------------------------------
+best Δnll        : lora_ttl
+best Δacc        : lora_ttl
+best Δnll/param  : modecode_ttl
+best Δnll/optB   : modecode_ttl
+best Δnll/aFLOP  : lora_ttl
+best Δnll/B(fp16): modecode_ttl
+best Δnll/KL     : taugate_ttl

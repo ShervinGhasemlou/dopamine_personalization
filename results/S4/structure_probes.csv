@@ -1,0 +1,6 @@
+axis,n_classes,majority_acc,loo_acc_lam0.1,loo_acc_lam1,loo_acc_lam10
+verbosity,3,0.380,1.000,1.000,0.990
+tone,3,0.370,1.000,1.000,0.980
+format,4,0.280,1.000,1.000,0.950
+casing,3,0.380,0.930,0.880,0.830
+signoff,3,0.440,1.000,0.980,0.540

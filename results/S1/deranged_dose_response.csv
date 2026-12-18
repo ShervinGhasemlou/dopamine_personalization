@@ -1,0 +1,11 @@
+method,n_axes_agree_with_source,n_cells,acc_v2_own_axes
+lora_r8,0,44,0.0349
+lora_r8,1,109,0.2049
+lora_r8,2,96,0.3846
+lora_r8,3,41,0.5802
+lora_r8,4,10,0.7200
+steer_ttl,0,44,0.0369
+steer_ttl,1,109,0.2045
+steer_ttl,2,96,0.3839
+steer_ttl,3,41,0.5787
+steer_ttl,4,10,0.7137

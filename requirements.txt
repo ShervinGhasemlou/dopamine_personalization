@@ -1,0 +1,9 @@
+torch>=2.1
+transformers>=4.44
+peft>=0.11
+accelerate>=0.30
+numpy>=1.24
+matplotlib>=3.7
+datasets>=2.18
+huggingface_hub>=0.23
+pyarrow>=15

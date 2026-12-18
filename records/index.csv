@@ -1,0 +1,41 @@
+record,kind,restores_to,results,paper
+S1/matched.csv,runs_db,runs/S1/matched/results.db,"results/S1/matched_cells.csv, paired_dopamine_vs.csv, p2_specificity.csv, archive_vs_rerun_v1.csv, stats.json; results/GAP/p4syn_summary.json, pooled_retest.csv","Sec. 5.1, 6.1, 6.3; Tables 1, 4; App. A.2"
+S1/controls.csv,runs_db,runs/S1/controls/results.db,"results/S1/matched_cells.csv (icl, prompt_only), p2_specificity.csv, deranged_*.csv, transfer_*.csv, stats.json","Sec. 6.1, 6.3; Table 4; App. B.2"
+S1/pooled.csv,runs_db,runs/S1/pooled/results.db,"results/S1/p2_specificity.csv, pooled_validation.csv, stats.json; results/GAP/pooled_retest.csv, p4syn_summary.json",Sec. 6.3; Table 4
+S2/test_syn.csv,runs_db,runs/S2/test_syn.db,"results/S2/test_table.csv, paired_vs_dopamine.json","Sec. 6.1, 7.2; Table 1"
+S2/test_sv.csv,runs_db,runs/S2/test_sv.db,"results/S2/test_table.csv, paired_vs_dopamine.json",Sec. 6.1; Table 1; App. C
+S2/test_amz.csv,runs_db,runs/S2/test_amz.db,"results/S2/test_table.csv, paired_vs_dopamine.json",Sec. 6.2; Table 1
+S2/val.csv,runs_db,runs/S2/val.db,"results/S2/val_grid.csv, selected.json","Sec. 5.3, 7.1; App. C"
+S2/val_sv.csv,runs_db,runs/S2/val_sv.db,"results/S2/val_grid.csv, selected.json",Sec. 7.1; App. C
+S2/val_amz.csv,runs_db,runs/S2/val_amz.db,"results/S2/val_grid.csv, selected.json",App. C
+S2/val_amz_qwen.csv,runs_db,runs/S2/val_amz_qwen.db,"results/S2/val_grid.csv, selected.json",-
+S4/layers.csv,runs_db,runs/S4/layers.db,results/S4/layers_trained.csv (rows with in_results_table = 1),Sec. 7.1; Figure 2a
+S4/pca_project_gpu.csv,runs_db,runs/S4/pca_project_gpu.db,results/S4/layers_evalzero.csv (rows with in_results_table = 1),Sec. 7.1; Figure 2a
+S4/pca_project.csv,runs_db,runs/S4/pca_project.db,"results/S4/pca_project.csv, code_reopt_test.csv",Sec. 7.3; Table 9; Figure 2b
+S4/code_reopt_val.csv,runs_db,runs/S4/code_reopt_val.db,results/S4/code_reopt_val.csv,Sec. 7.3; Table 10
+S4/code_reopt_test.csv,runs_db,(source_db),results/S4/code_reopt_test.csv,Sec. 7.3; Table 9; Figure 2b
+S4/mech.csv,runs_db,runs/S4/mech.db,results/S4/mech_argmax_edit.csv (20 users; superseded by results/GAP/s4_mech_argmax_edit.csv),-
+S7/ctx.csv,runs_db,runs/S7/ctx.db,"results/S7/summary_ctx_cells.csv, summary_ctx_paired.csv, ctx_val_prompt32_cells.csv; results/GAP/ctx_doplr_summary.json, s2ctx_vs_dopamine.csv",Sec. 6.5; Table 6; App. B.5
+S7/orig.csv,runs_db,runs/S7/orig.db,"results/GAP/s7_orig_cells.csv, s7_orig_paired.csv",App. B.1
+GAP/p4syn.csv,runs_db,runs/GAP/p4syn/results.db,"results/GAP/p4syn_summary.json, p4syn_val_grid.csv",Sec. 6.1; App. C
+GAP/pooled.csv,runs_db,runs/GAP/pooled/results.db,"results/GAP/pooled_retest.csv, p4syn_summary.json",-
+GAP/s2ctx.csv,runs_db,runs/GAP/s2ctx/s2ctx.db,results/GAP/s2ctx_vs_dopamine.csv,Sec. 6.5; App. B.5
+GAP/ctx.csv,runs_db,runs/GAP/ctx/ctx.db,"results/GAP/ctx_doplr_summary.json, ctx_doplr_val_grid.csv",Sec. 6.5; Table 6; App. B.5
+GAP/s4_mech.csv,runs_db,runs/GAP/s4/mech.db,results/GAP/s4_mech_argmax_edit.csv,Sec. 7.2; Table 8
+GAP/s4_layers.csv,runs_db,runs/GAP/s4/layers.db,results/GAP/s4_layers_trained.csv,-
+GAP/s4_evalzero.csv,runs_db,runs/GAP/s4/evalzero.db,"results/GAP/s4_layers_evalzero.csv, s4_code_reopt_test_vs_full.csv",-
+GAP/s4_reopt_val.csv,runs_db,runs/GAP/s4/reopt_val.db,results/GAP/s4_code_reopt_val.csv,-
+GAP/s4_reopt_test.csv,runs_db,runs/GAP/s4/reopt_test.db,"results/GAP/s4_code_reopt_test.csv, s4_code_reopt_test_vs_full.csv",-
+S3/rows.csv,s3_rows,runs/S3/<model_dir>/<cell>/<file>,"results/S3/*.csv, tables.md, atypicality.txt, selected.json","Sec. 5.1, 6.2, 6.3; Tables 1, 4; App. A.1, B.2, B.4, C"
+S3/cells.csv,s3_cfg,runs/S3/<model_dir>/<cell>/<file>,run configurations of the S3 cells,-
+S3/pool_labels.csv,s3_pool_labels,runs/S3/<model_dir>/pool_labels.json,"results/S3/atypicality.txt, atypicality_*.csv",Sec. 5.1; App. B.2
+S4/structure_per_user.csv,table,-,"results/S4/structure_summary.json, structure_probes.csv",Sec. 7.3; App. D.3
+S5/train_cost.csv,s5_train_cost,runs/S5/train_cost/<file>,"results/S5/train_cost_summary.csv, train_cost_per_user.csv",Sec. 5.3; Table 12
+S5/serve.csv,s5_serve,runs/S5/serve/<file>,results/S5/serve_summary.csv,Sec. 8; Table 13; Figure 2c
+S5/vllm.csv,s5_vllm,runs/S5/vllm/<file>,results/S5/serve_summary.csv,Sec. 8; Table 13
+S5/serve_graph.csv,s5_serve_graph,runs/S5/serve_graph/<file>,"results/S5/serve_graph_summary.csv, serve_graph_check.csv",App. F
+S5/correctness.csv,s5_correctness,runs/S5/correctness/<file>,results/S5/correctness_summary.csv,Sec. 8; App. F
+S6/qwen2.5-1.5b-instruct_product_review_scores_val.csv,table,-,results/S6/qwen2.5-1.5b-instruct_product_review_summary_val.csv,App. B.3 (StyleVector layer and scale)
+S6/qwen2.5-7b-instruct_product_review_scores_val.csv,table,-,results/S6/qwen2.5-7b-instruct_product_review_summary_val.csv,App. B.3 (StyleVector layer and scale)
+S6/qwen2.5-1.5b-instruct_topic_writing_scores_val.csv,table,-,results/S6/qwen2.5-1.5b-instruct_topic_writing_summary_val.csv,App. B.3 (StyleVector layer and scale)
+S6/qwen2.5-7b-instruct_topic_writing_scores_val.csv,table,-,results/S6/qwen2.5-7b-instruct_topic_writing_summary_val.csv,App. B.3 (StyleVector layer and scale)

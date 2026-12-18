@@ -1,0 +1,35 @@
+{
+ "n_targets": 46800,
+ "n_user_seeds": 390,
+ "target_failures_by_axis": {
+  "v1": {
+   "verbosity": 0,
+   "tone": 0,
+   "format": 13320,
+   "casing": 1920,
+   "signoff": 0
+  },
+  "v2f": {
+   "verbosity": 0,
+   "tone": 0,
+   "format": 0,
+   "casing": 1920,
+   "signoff": 0
+  },
+  "v2": {
+   "verbosity": 0,
+   "tone": 0,
+   "format": 0,
+   "casing": 0,
+   "signoff": 0
+  }
+ },
+ "user_seeds_with_nonidentifiable_casing": 16,
+ "oracle_overall_first16_mean": {
+  "v1": 0.934871794871795,
+  "v2": 1.0
+ },
+ "v1_vs_v2f_nonformat_disagreements": 0,
+ "v1_vs_v2_disagreements_outside_allowed": 0
+}
+ACCEPTANCE PASS
